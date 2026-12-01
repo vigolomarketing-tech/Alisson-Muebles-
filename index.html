@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mesas, sillas y sillones de fábrica | Alisson Muebles</title>
+<meta name="description" content="Alisson Muebles: fábrica de mesas, sillas y sillones con venta directa. Armá tu pedido y mandalo por WhatsApp. Pagás al recibir, sin seña ni anticipo.">
+<meta name="theme-color" content="#0d0b09">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Alisson Muebles — Todo para tu hogar">
+<meta property="og:description" content="Mesas, sillas y sillones de fábrica. Pagás al recibir, sin seña ni anticipo.">
+<meta property="og:image" content="img/og.jpg"><!-- PENDIENTE: URL absoluta + og:url al publicar en el dominio final -->
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,800;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FurnitureStore","name":"Alisson Muebles","description":"Fábrica de mesas, sillas y sillones con venta directa al público. Pagás al recibir.","telephone":"+5491169743082","image":"img/og.jpg","openingHours":"Mo-Su 00:00-23:59","priceRange":"$$"}
+</script>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Alisson Muebles, inicio">
+    <img src="img/logo.webp" alt="Logo de Alisson Muebles" width="46" height="46">
+    <span>Alisson <em>Muebles</em></span>
+  </a>
+  <nav class="links" id="links" aria-label="Principal">
+    <a href="#combos">Combos</a>
+    <a href="#catalogo">Catálogo</a>
+    <a href="#como-comprar">Cómo comprar</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <button class="cart-btn" id="cartOpen" aria-label="Abrir pedido">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 12.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/></svg>
+    <b id="cartCount">0</b>
+  </button>
+  <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="ring"></div>
+  <div class="hero-in">
+    <div class="hero-text">
+      <p class="kicker">Fábrica de muebles · Venta directa</p>
+      <h1>Muebles de fábrica, <em>pagás cuando te llegan</em></h1>
+      <p class="lead">Mesas, sillas y sillones hechos por nosotros. Los recibís en tu casa, los revisás y recién ahí abonás. Sin seña, sin anticipo.</p>
+      <div class="cta-row">
+        <a class="btn gold" href="#catalogo">Ver catálogo</a>
+        <a class="btn ghost" id="heroWa" href="#" target="_blank" rel="noopener">Pedí por WhatsApp</a>
+      </div>
+      <ul class="chips">
+        <li>✔ Sin seña ni anticipo</li><li>✔ Entrega a domicilio</li><li>✔ Fabricación propia</li>
+      </ul>
+    </div>
+    <div class="stage-wrap">
+      <div class="stage" id="stage" aria-label="Muebles destacados"></div>
+      <div class="stage-cap" id="stageCap"></div>
+      <div class="stage-nav">
+        <button id="stPrev" aria-label="Anterior">‹</button>
+        <button id="stNext" aria-label="Siguiente">›</button>
+      </div>
+    </div>
+  </div>
+<div class="ribbon" aria-hidden="true"><div class="ribbon-track">
+  <span>Sin seña</span><span>★</span><span>Abonás al recibir</span><span>★</span><span>Envío a domicilio</span><span>★</span><span>Fabricación propia</span><span>★</span>
+  <span>Sin seña</span><span>★</span><span>Abonás al recibir</span><span>★</span><span>Envío a domicilio</span><span>★</span><span>Fabricación propia</span><span>★</span>
+</div></div>
+  <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0,64 C240,120 480,0 720,48 C960,96 1200,110 1440,40 L1440,120 L0,120 Z" fill="#faf6ee"/></svg>
+</section>
+
+<section class="sec" id="combos">
+  <div class="head reveal">
+    <p class="kicker dark">Ahorrá armando tu casa</p>
+    <h2>Combos <em>más pedidos</em></h2>
+  </div>
+  <div class="carousel-wrap">
+    <button class="car-btn l" id="carPrev" aria-label="Combos anteriores">‹</button>
+    <div class="carousel" id="carousel"></div>
+    <button class="car-btn r" id="carNext" aria-label="Combos siguientes">›</button>
+  </div>
+</section>
+
+<section class="sec alt" id="catalogo">
+  <div class="head reveal">
+    <p class="kicker dark">Todo el catálogo</p>
+    <h2>Elegí tu <em>mueble</em></h2>
+    <p class="sub" id="totalTxt"></p>
+  </div>
+  <div class="toolbar reveal">
+    <input type="search" id="q" placeholder="Buscar: sillón, mesa, combo…" aria-label="Buscar en el catálogo">
+    <div class="filters" id="filters" role="tablist"></div>
+  </div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <div class="grid" id="grid"></div>
+  <p class="note">Precios en pesos argentinos, sujetos a cambios. Consultá disponibilidad y colores por WhatsApp.</p>
+</section>
+
+<section class="steps" id="como-comprar">
+  <svg class="wave top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 C240,110 480,90 720,50 C960,10 1200,0 1440,64 L1440,0 L0,0 Z" fill="#fff"/></svg>
+  <div class="steps-in">
+    <div class="head reveal light">
+      <p class="kicker">Comprar es fácil</p>
+      <h2>Así de simple, <em>sin riesgo</em></h2>
+    </div>
+    <ol class="step-list">
+      <li class="reveal"><span>1</span><h3>Elegí</h3><p>Sumá los muebles al pedido o consultanos por WhatsApp.</p></li>
+      <li class="reveal"><span>2</span><h3>Coordinamos</h3><p>Te confirmamos modelo, color y cuándo te lo llevamos.</p></li>
+      <li class="reveal"><span>3</span><h3>Recibís y pagás</h3><p>Lo revisás en tu casa y abonás recién ahí. No pedimos seña.</p></li>
+    </ol>
+  </div>
+  <svg class="wave bot" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0,80 C240,10 480,30 720,70 C960,110 1200,120 1440,50 L1440,120 L0,120 Z" fill="#faf6ee"/></svg>
+</section>
+
+<section class="sec" id="resenas" hidden>
+  <div class="head"><h2>Lo que <em>dicen</em></h2></div>
+  <div class="reviews" id="reviews"></div>
+</section>
+
+<section class="sec contact" id="contacto">
+  <div class="contact-card reveal">
+    <img src="img/logo.webp" alt="" width="96" height="96" loading="lazy">
+    <h2>¿Te armamos el <em>presupuesto?</em></h2>
+    <p>Escribinos y te respondemos con modelos, colores y fecha de entrega.</p>
+    <a class="btn gold big" id="contactWa" href="#" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+    <ul class="contact-list">
+      <li>📞 <a id="telLink" href="#"></a></li>
+      <li>🕐 <span id="horario"></span></li>
+      <li id="zonaLi" hidden>📍 <span id="zona"></span></li>
+      <li id="igLi" hidden>📸 <a id="igLink" href="#" target="_blank" rel="noopener">Seguinos en Instagram</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <p>© <span id="year"></span> Alisson Muebles · Todo para tu hogar</p>
+  <p>Web hecha por <a href="https://vigolowebstudio.com" target="_blank" rel="noopener">Vigolo Web Studio</a></p>
+</footer>
+
+<a class="wa-fab" id="waFab" href="#" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">
+  <svg viewBox="0 0 24 24" width="28" height="28" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 2a8 8 0 1 1-4.2 14.800l-.4-.2-2.400.6.700-2.300-.2-.4A8 8 0 0 1 12 4zm-3 3.500c-.3 0-.6.100-.8.600-.3.600-.8 1.800 0 3.100 1.200 2.300 3.700 4.200 5.500 4.600 1 .2 1.800-.3 2.100-1 .2-.5.2-.9.100-1l-1.800-.9c-.3-.1-.5 0-.7.200l-.6.800c-.1.100-.3.200-.5.100-1.200-.5-2.200-1.300-2.800-2.400-.1-.2 0-.4.100-.5l.5-.6c.1-.2.100-.4 0-.5l-.7-1.600c-.1-.3-.3-.4-.4-.4z"/></svg>
+</a>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Tu pedido" aria-hidden="true">
+  <div class="drawer-head"><h2>Tu pedido</h2><button id="cartClose" aria-label="Cerrar pedido">×</button></div>
+  <div class="drawer-body" id="cartItems"></div>
+  <form class="drawer-foot" id="orderForm" novalidate>
+    <div class="total"><span>Total</span><b id="cartTotal">$ 0</b></div>
+    <label>Nombre<input name="nombre" required autocomplete="name"></label>
+    <label>Localidad y dirección de entrega<input name="direccion" required autocomplete="street-address"></label>
+    <label>Forma de pago<select name="pago" id="pagoSel"></select></label>
+    <label>Aclaraciones (opcional)<textarea name="notas" rows="2" placeholder="Colores, horarios, piso…"></textarea></label>
+    <button class="btn gold big" type="submit">Enviar pedido por WhatsApp</button>
+    <p class="mini">No pedimos seña: abonás cuando recibís el mueble.</p>
+  </form>
+</aside>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
